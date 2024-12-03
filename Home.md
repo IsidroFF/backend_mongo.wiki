@@ -1,1 +1,1 @@
-Presentacion
+Proyecto Admistración de estudiantes para TecNM, para trabajar con el proyecto es recomendable agregar los siguientes datos dentro de la colección para las siguientes.
